@@ -15,4 +15,4 @@ For registering as a new user on Synereo network
 and fill the token as below from you email. Then click on "Verify" button. This one time token and once verified can't be used again.
 ![Verify token](https://github.com/synereo/docs/blob/master/images/newusertokenverificationaftersignup.png)
 
-4 - If successful, you will be presented with screen below and click "Login". ![](https://github.com/synereo/docs/blob/master/images/validationtoken.png)
+4 - If successful, you will be presented with screen below and click "Login" then follow the login process on login screen ![](https://github.com/synereo/docs/blob/master/images/validationtoken.png)
